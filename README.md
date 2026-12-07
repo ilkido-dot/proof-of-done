@@ -152,7 +152,9 @@ Other adjustments:
 Close any running Claude Code first. Start a new session in an empty folder **without git**:
 
 ```bash
-mkdir ~/harness-test && cd ~/harness-test && claude
+mkdir ~/harness-test
+cd ~/harness-test
+claude
 ```
 
 Type `/hooks` and check that UserPromptSubmit, PostToolUse and Stop each list one verify_gate. Then enter these in order:

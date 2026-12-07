@@ -150,7 +150,9 @@ python3 -c "import json,os;json.load(open(os.path.expanduser('~/.claude/settings
 已經開著的 Claude Code 先關掉。在一個**沒有 git** 的空資料夾開新的 session：
 
 ```bash
-mkdir ~/harness-test && cd ~/harness-test && claude
+mkdir ~/harness-test
+cd ~/harness-test
+claude
 ```
 
 先輸入 `/hooks`，確認 UserPromptSubmit、PostToolUse、Stop 底下各有一個 verify_gate。然後依序輸入：
