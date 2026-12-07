@@ -53,4 +53,5 @@ If files changed this turn, or my message says "high-risk", and the reply doesn'
 - Exception: updating only the "Last triggered" date of an existing entry needs no draft. Approving the permission prompt counts as my approval.
 - When lessons.md has more than 20 entries, remind me at the end of the verification report to clean it up.
 - If a lesson doesn't fit the situation, say so instead of forcing it.
+- If a lesson you draft also applies to claude.ai chats, remind me to save it to chat memory too.
 - Why: make each mistake only once, without letting the lesson file turn into noise.
